@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-l*+warzu+qz4o=o)zj9*2k=(w=+va)h1*yv+(qo10%y2ucd6ey
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['ex-of-project-backend.onrender.com']
 
 
 # Application definition
@@ -51,6 +51,7 @@ MIDDLEWARE = [
     'django.contrib.messages.middleware.MessageMiddleware',     # lazima iwepo
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
     "corsheaders.middleware.CorsMiddleware",
+    'whitenoise.middleware.WhiteNoiseMiddleware',
 ]
 
 
@@ -128,3 +129,7 @@ STATIC_URL = 'static/'
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 AUTH_USER_MODEL = 'myapp.User'
 CORS_ALLOW_ALL_ORIGINS = True
+MIDDLEWARE
+CORS_ALLOWED_ORIGINS = [
+    "https://my-ex-of-project.vercel.app"
+]
